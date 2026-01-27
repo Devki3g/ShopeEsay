@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header/Navbar -->
+    <header class="header">
+        <a href="#" class="logo">
+            <i class="fas fa-shopping-bag"></i> ShopEasy
+        </a>
+        
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#about">About</a>
+            <a href="#review">Reviews</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        
+        <div class="icons">
+            <div class="fas fa-search" id="search-btn"></div>
+            <div class="fas fa-shopping-cart" id="cart-btn"></div>
+            <div class="fa-solid fa-user-plus" id="login-btn"></div>
+            <div class="fas fa-bars" id="menu-btn"></div>
+        </div>
+        
+        <div class="search-form">
+            <input type="search" id="search-box" placeholder="Search here...">
+            <label for="search-box" class="fas fa-search"></label>
+        </div>
+        
+        <div class="shopping-cart">
+            <div class="cart-items"></div>
+            <div class="total">Total: $<span>0</span></div>
+            <a href="#" class="btn checkout-btn">Checkout</a>
+        </div>
+        
+        <div class="form-box" id="login">
+            <form >
+                <h3>Login Now</h3>
+                <input type="email"     placeholder="Your Email" class="box">
+                <input type="password" placeholder="Your Password" class="box">
+                <p>Forgot password? <a href="#">Click here</a></p>
+                <p>Don't have an account? <a href="#">Create now</a></p>
+                <input type="submit" value="Login" class="btn">
+            </form>
+        </div>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+        <div class="content">
+            <h3>Fresh And <span>Organic</span> Products For You</h3>
+            <p>Shop the best quality products at affordable prices with fast delivery!</p>
+            <a href="#products" class="btn">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="box-container">
+            <div class="box">
+                <i class="fas fa-shipping-fast"></i>
+                <h3>Free Shipping</h3>
+                <p>On orders over $50</p>
+            </div>
+            
+            <div class="box">
+                <i class="fas fa-undo"></i>
+                <h3>Easy Returns</h3>
+                <p>30-day return policy</p>
+            </div>
+            
+            <div class="box">
+                <i class="fas fa-lock"></i>
+                <h3>Secure Payment</h3>
+                <p>100% secure checkout</p>
+            </div>
+            
+            <div class="box">
+                <i class="fas fa-headset"></i>
+                <h3>24/7 Support</h3>
+                <p>Call us anytime</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <h1 class="heading">Our <span>Products</span></h1>
+        
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="electronics">Electronics</button>
+            <button class="filter-btn" data-filter="clothing">Clothing</button>
+            <button class="filter-btn" data-filter="home">Home & Kitchen</button>
+        </div>
+        
+        <div class="product-container"></div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h1 class="heading"><span>About</span> Us</h1>
+        
+        <div class="row">
+            <div class="image">
+                <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="About Us">
+            </div>
+            
+            <div class="content">
+                <h3>Why Choose Us?</h3>
+                <p>We are committed to providing the best shopping experience with high-quality products, competitive prices, and excellent customer service.</p>
+                <p>Our team works tirelessly to ensure that you get exactly what you need, when you need it, with the convenience of online shopping.</p>
+                <a href="#" class="btn">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Review Section -->
+    <section class="review" id="review">
+        <h1 class="heading">Customer's <span>Review</span></h1>
+        
+        <div class="review-container">
+            <div class="box">
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <p>Great products and fast delivery! I've ordered multiple times and always been satisfied with the quality.</p>
+                <div class="user">
+                    <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="user">
+                    <div class="user-info">
+                        <h3>Sarah Johnson</h3>
+                        <span>Happy Customer</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="box">
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p>Excellent customer service! They helped me resolve an issue quickly and professionally.</p>
+                <div class="user">
+                    <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="user">
+                    <div class="user-info">
+                        <h3>Michael Chen</h3>
+                        <span>Happy Customer</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="box">
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p>Good prices and frequent sales. I've saved a lot shopping here compared to other stores.</p>
+                <div class="user">
+                    <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="user">
+                    <div class="user-info">
+                        <h3>Emily Rodriguez</h3>
+                        <span>Happy Customer</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h1 class="heading"><span>Contact</span> Us</h1>
+        
+        <div class="row">
+            <form action="">
+                <h3>Get In Touch</h3>
+                <div class="inputBox">
+                    <span class="fas fa-user"></span>
+                    <input type="text" placeholder="Name">
+                </div>
+                <div class="inputBox">
+                    <span class="fas fa-envelope"></span>
+                    <input type="email" placeholder="Email">
+                </div>
+                <div class="inputBox">
+                    <span class="fas fa-phone"></span>
+                    <input type="number" placeholder="Phone">
+                </div>
+                <div class="inputBox">
+                    <textarea placeholder="Message"></textarea>
+                </div>
+                <input type="submit" value="Send Message" class="btn">
+            </form>
+            
+            <div class="contact-info">
+                <h3>Contact Information</h3>
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <p>123 Main Street, Cityville, ST 12345</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-phone"></i>
+                    <p>+1 (555) 123-4567</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <p>info@shopeasy.com</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-clock"></i>
+                    <p>Monday - Friday: 9am to 5pm</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <section class="footer">
+        <div class="box-container">
+            <div class="box">
+                <h3>ShopEasy <i class="fas fa-shopping-bag"></i></h3>
+                <p>Your one-stop shop for all your needs. Quality products at affordable prices.</p>
+                <div class="share">
+                    <a href="#" class="fab fa-facebook-f"></a>
+                    <a href="#" class="fab fa-twitter"></a>
+                    <a href="#" class="fab fa-instagram"></a>
+                    <a href="#" class="fab fa-linkedin"></a>
+                </div>
+            </div>
+            
+            <div class="box">
+                <h3>Quick Links</h3>
+                <a href="#home" class="links"> <i class="fas fa-arrow-right"></i> Home </a>
+                <a href="#products" class="links"> <i class="fas fa-arrow-right"></i> Products </a>
+                <a href="#about" class="links"> <i class="fas fa-arrow-right"></i> About </a>
+                <a href="#review" class="links"> <i class="fas fa-arrow-right"></i> Reviews </a>
+                <a href="#contact" class="links"> <i class="fas fa-arrow-right"></i> Contact </a>
+            </div>
+            
+            <div class="box">
+                <h3>Newsletter</h3>
+                <p>Subscribe for latest updates</p>
+                <form action="">
+                    <input type="email" placeholder="Your Email" class="email">
+                    <input type="submit" value="Subscribe" class="btn">
+                </form>
+            </div>
+        </div>
+        
+        <div class="credit">Created by <span>AZCoding</span> | All rights reserved</div>
+    </section>
+
+    
+    <script src="js/main.js"></script>
+</body>
+</html>
